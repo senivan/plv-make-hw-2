@@ -1,5 +1,4 @@
 #include <stdio.h>
-#include "my_math.h"
 
 int main(int argc, char const *argv[])
 {
